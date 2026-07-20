@@ -1,0 +1,8 @@
+font-family="MonaspiceNe NFM Medium"
+theme = Kanagawa-Dragon
+keybind = f11=toggle_fullscreen
+window-padding-balance = true
+window-padding-color = extend
+window-padding-y = 0
+adjust-cell-height = 15%
+

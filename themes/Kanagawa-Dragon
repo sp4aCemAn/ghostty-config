@@ -1,0 +1,31 @@
+# Kanagawa Dragon for Ghostty
+background = #181616
+foreground = #c5c9c5
+cursor-color = #c5c9c5
+selection-background = #282727
+selection-foreground = #c5c9c5
+
+# Black
+palette = 0=#393836
+palette = 8=#625e5a
+# Red
+palette = 1=#c4746e
+palette = 9=#c4746e
+# Green
+palette = 2=#87a987
+palette = 10=#87a987
+# Yellow
+palette = 3=#c4b28a
+palette = 11=#c4b28a
+# Blue
+palette = 4=#8ba4b0
+palette = 12=#8ba4b0
+# Magenta
+palette = 5=#a292a3
+palette = 13=#a292a3
+# Cyan
+palette = 6=#8ea4a2
+palette = 14=#8ea4a2
+# White
+palette = 7=#a6a69c
+palette = 15=#c5c9c5
