@@ -1,4 +1,5 @@
-font-family="MonaspiceNe NFM Medium"
+font-family = MonaspiceNe NFM
+font-style = Medium
 theme = Kanagawa-Dragon
 keybind = f11=toggle_fullscreen
 window-padding-balance = true
