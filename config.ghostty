@@ -17,4 +17,4 @@ cursor-style-blink = false
 command = tmux new-session -A -s main
 # Term scroll sensitivity
 
-mouse-scroll-multiplier=precision:1,discrete:0.5
+mouse-scroll-multiplier=precision:0.2,discrete:0.5
